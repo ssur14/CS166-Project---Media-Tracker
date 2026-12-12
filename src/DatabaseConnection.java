@@ -5,7 +5,7 @@ import java.sql.SQLException;
 public class DatabaseConnection {
 
     // Change these settings to match your PostgreSQL database.
-    private static final String URL = "jdbc:postgresql://localhost:5432/imdb";
+    private static final String URL = "jdbc:postgresql://localhost:5432/mediatracker";
     private static final String USER = "postgres";
     private static final String PASSWORD = "YOUR_PASSWORD";
 
