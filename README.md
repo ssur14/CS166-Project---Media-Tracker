@@ -6,6 +6,8 @@ By Shikha Suralikal
 
 Requires JDK 8 or newer (`javac -version` should print a version). Run from the project folder.
 
+Change the settings in src/DatabaseConnection.java to match your PostgreSQL database.
+
 **Mac / Linux**
 
 ```
