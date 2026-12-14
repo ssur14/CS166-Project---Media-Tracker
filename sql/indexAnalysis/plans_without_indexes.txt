@@ -1,0 +1,23 @@
+                                                           QUERY PLAN                                                            
+---------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=22227.97..22227.98 rows=1 width=32) (actual time=46.307..47.586 rows=1 loops=1)
+   ->  Gather  (cost=22227.75..22227.96 rows=2 width=32) (actual time=46.274..47.560 rows=3 loops=1)
+         Workers Planned: 2
+         Workers Launched: 2
+         ->  Partial Aggregate  (cost=21227.75..21227.76 rows=1 width=32) (actual time=44.355..44.356 rows=1 loops=3)
+               ->  Parallel Seq Scan on review  (cost=0.00..21227.74 rows=4 width=4) (actual time=29.892..44.349 rows=3 loops=3)
+                     Filter: (mediaid = 5000)
+                     Rows Removed by Filter: 666668
+ Planning time: 0.312 ms
+ Execution time: 47.636 ms
+(10 rows)
+
+                                                    QUERY PLAN                                                     
+-------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=3438.05..3438.06 rows=1 width=8) (actual time=15.583..15.584 rows=1 loops=1)
+   ->  Seq Scan on ingenre  (cost=0.00..3386.26 rows=20716 width=0) (actual time=0.004..14.582 rows=20004 loops=1)
+         Filter: (genreid = 3)
+         Rows Removed by Filter: 180017
+ Planning time: 0.071 ms
+ Execution time: 15.595 ms
+(6 rows)

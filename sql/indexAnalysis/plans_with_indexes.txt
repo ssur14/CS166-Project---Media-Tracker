@@ -1,0 +1,19 @@
+                                                           QUERY PLAN                                                            
+---------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=8.63..8.64 rows=1 width=32) (actual time=0.068..0.069 rows=1 loops=1)
+   ->  Index Scan using idx_review_media on review  (cost=0.43..8.60 rows=10 width=4) (actual time=0.048..0.050 rows=10 loops=1)
+         Index Cond: (mediaid = 5000)
+ Planning time: 0.336 ms
+ Execution time: 0.115 ms
+(5 rows)
+
+                                                                   QUERY PLAN                                                                   
+------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=615.52..615.53 rows=1 width=8) (actual time=3.403..3.403 rows=1 loops=1)
+   ->  Index Only Scan using idx_ingenre_genre on ingenre  (cost=0.42..566.13 rows=19755 width=0) (actual time=0.058..2.380 rows=20004 loops=1)
+         Index Cond: (genreid = 3)
+         Heap Fetches: 0
+ Planning time: 0.103 ms
+ Execution time: 3.419 ms
+(6 rows)
+
